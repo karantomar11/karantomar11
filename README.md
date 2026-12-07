@@ -8,9 +8,11 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-karantomar11-06090E?style=flat-square&logo=github&logoColor=00E5FF)](https://github.com/karantomar11)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-06090E?style=flat-square&logo=linkedin&logoColor=00FFAA)](https://www.linkedin.com/in/karan-tomar-1608b324b/)
-[![Status](https://img.shields.io/badge/SIGNAL-OPEN_FOR_WERKSTUDENT-06090E?style=flat-square&logo=gnubash&logoColor=00E5FF)](https://www.linkedin.com/in/karan-tomar-1608b324b/)
+<a href="https://github.com/karantomar11"><img src="./assets/btn-github.svg" height="32" alt="GitHub" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/karan-tomar-1608b324b/"><img src="./assets/btn-linkedin.svg" height="32" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/karan-tomar-1608b324b/"><img src="./assets/btn-status.svg" height="32" alt="Open for Werkstudent" /></a>
 
 </div>
 
@@ -119,13 +121,9 @@ profile:
 
 ### `0x02 // TECH STACK & ENGINEERING TOOLKIT`
 
-| Domain | Technologies & Frameworks |
-| :--- | :--- |
-| **`0xA1` Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-06090E?style=flat-square&logo=typescript&logoColor=00E5FF) ![Python](https://img.shields.io/badge/Python-06090E?style=flat-square&logo=python&logoColor=00FFAA) ![JavaScript](https://img.shields.io/badge/JavaScript-06090E?style=flat-square&logo=javascript&logoColor=00E5FF) ![SQL](https://img.shields.io/badge/SQL-06090E?style=flat-square&logo=postgresql&logoColor=8C5AFF) |
-| **`0xA2` Frontend & UI** | ![Next.js](https://img.shields.io/badge/Next.js-06090E?style=flat-square&logo=nextdotjs&logoColor=EEF6FC) ![React 19](https://img.shields.io/badge/React_19-06090E?style=flat-square&logo=react&logoColor=00E5FF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06090E?style=flat-square&logo=tailwind-css&logoColor=00FFAA) ![Vite](https://img.shields.io/badge/Vite-06090E?style=flat-square&logo=vite&logoColor=8C5AFF) |
-| **`0xA3` Backend & Pipelines** | ![FastAPI](https://img.shields.io/badge/FastAPI-06090E?style=flat-square&logo=fastapi&logoColor=00FFAA) ![n8n](https://img.shields.io/badge/n8n-06090E?style=flat-square&logo=n8n&logoColor=FF2D95) ![Node.js](https://img.shields.io/badge/Node.js-06090E?style=flat-square&logo=nodedotjs&logoColor=00FFAA) ![Express](https://img.shields.io/badge/Express-06090E?style=flat-square&logo=express&logoColor=EEF6FC) ![Docker](https://img.shields.io/badge/Docker-06090E?style=flat-square&logo=docker&logoColor=00E5FF) |
-| **`0xA4` Database & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-06090E?style=flat-square&logo=postgresql&logoColor=00E5FF) ![Supabase](https://img.shields.io/badge/Supabase-06090E?style=flat-square&logo=supabase&logoColor=00FFAA) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-06090E?style=flat-square&logo=googlecloud&logoColor=00E5FF) ![Firebase](https://img.shields.io/badge/Firebase-06090E?style=flat-square&logo=firebase&logoColor=FF2D95) |
-| **`0xA5` Tooling & AI** | ![Git](https://img.shields.io/badge/Git-06090E?style=flat-square&logo=git&logoColor=FF2D95) ![GitHub](https://img.shields.io/badge/GitHub-06090E?style=flat-square&logo=github&logoColor=EEF6FC) ![VS Code](https://img.shields.io/badge/VS_Code-06090E?style=flat-square&logo=visualstudiocode&logoColor=00E5FF) ![Vitest](https://img.shields.io/badge/Vitest-06090E?style=flat-square&logo=vitest&logoColor=00FFAA) ![Postman](https://img.shields.io/badge/Postman-06090E?style=flat-square&logo=postman&logoColor=8C5AFF) |
+<p align="center">
+  <img src="./assets/stack-matrix.svg" width="100%" alt="Tech Stack Matrix" />
+</p>
 
 <br/>
 
