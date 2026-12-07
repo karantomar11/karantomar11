@@ -33,7 +33,7 @@
   <line x1="20" y1="66" x2="980" y2="66" stroke="#142336" stroke-width="1"/>
   <rect x="22" y="77" width="46" height="22" rx="3" fill="#0E1726" stroke="#1E334D" stroke-width="1"/>
   <text x="45" y="92" text-anchor="middle" fill="#00E5FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">0xA2</text>
-  <text x="80" y="92" fill="#EEF6FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">FRONTEND & UI</text>
+  <text x="80" y="92" fill="#EEF6FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">FRONTEND &amp; UI</text>
   <rect x="255" y="76" width="77" height="24" rx="4" fill="#0B121E" stroke="#1E334D" stroke-width="1"/>
   <circle cx="266" cy="88" r="3" fill="#EEF6FC"/>
   <text x="276" y="92" fill="#DCE8F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Next.js</text>
@@ -52,7 +52,7 @@
   <line x1="20" y1="114" x2="980" y2="114" stroke="#142336" stroke-width="1"/>
   <rect x="22" y="125" width="46" height="22" rx="3" fill="#0E1726" stroke="#1E334D" stroke-width="1"/>
   <text x="45" y="140" text-anchor="middle" fill="#00E5FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">0xA3</text>
-  <text x="80" y="140" fill="#EEF6FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">BACKEND & PIPELINES</text>
+  <text x="80" y="140" fill="#EEF6FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">BACKEND &amp; PIPELINES</text>
   <rect x="255" y="124" width="77" height="24" rx="4" fill="#0B121E" stroke="#1E334D" stroke-width="1"/>
   <circle cx="266" cy="136" r="3" fill="#00FFAA"/>
   <text x="276" y="140" fill="#DCE8F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">FastAPI</text>
@@ -74,7 +74,7 @@
   <line x1="20" y1="162" x2="980" y2="162" stroke="#142336" stroke-width="1"/>
   <rect x="22" y="173" width="46" height="22" rx="3" fill="#0E1726" stroke="#1E334D" stroke-width="1"/>
   <text x="45" y="188" text-anchor="middle" fill="#00E5FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">0xA4</text>
-  <text x="80" y="188" fill="#EEF6FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">DATABASE & CLOUD</text>
+  <text x="80" y="188" fill="#EEF6FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">DATABASE &amp; CLOUD</text>
   <rect x="255" y="172" width="98" height="24" rx="4" fill="#0B121E" stroke="#1E334D" stroke-width="1"/>
   <circle cx="266" cy="184" r="3" fill="#00E5FF"/>
   <text x="276" y="188" fill="#DCE8F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PostgreSQL</text>
@@ -96,7 +96,7 @@
   <line x1="20" y1="210" x2="980" y2="210" stroke="#142336" stroke-width="1"/>
   <rect x="22" y="221" width="46" height="22" rx="3" fill="#0E1726" stroke="#1E334D" stroke-width="1"/>
   <text x="45" y="236" text-anchor="middle" fill="#00E5FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">0xA5</text>
-  <text x="80" y="236" fill="#EEF6FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">AI & TOOLING</text>
+  <text x="80" y="236" fill="#EEF6FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">AI &amp; TOOLING</text>
   <rect x="255" y="220" width="161" height="24" rx="4" fill="#0B121E" stroke="#1E334D" stroke-width="1"/>
   <circle cx="266" cy="232" r="3" fill="#00E5FF"/>
   <text x="276" y="236" fill="#DCE8F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Gemini / Claude API</text>
