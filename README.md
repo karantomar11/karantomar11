@@ -121,17 +121,13 @@ profile:
 
 ### `0x02 // TECH STACK & ENGINEERING TOOLKIT`
 
-<p align="center">
-  <img src="./assets/stack-matrix.svg" width="100%" alt="Tech Stack Matrix" />
-</p>
-
-<br/>
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,react,nextjs,tailwind,postgres,supabase,docker,git,github,vscode,postman,gcp,linux&theme=dark" alt="My Tech Stack" />
-  </a>
-</div>
+| Domain | Stack Icons |
+| :--- | :--- |
+| **`0xA1` Languages** | <img src="https://skillicons.dev/icons?i=py,ts,js,c&theme=dark" height="42" alt="Languages" /> |
+| **`0xA2` Frontend & UI** | <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,html,css&theme=dark" height="42" alt="Frontend" /> |
+| **`0xA3` Backend & Pipelines** | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,docker,linux,bash&theme=dark" height="42" alt="Backend" /> |
+| **`0xA4` Database & Cloud** | <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,gcp,firebase,aws&theme=dark" height="42" alt="Database & Cloud" /> |
+| **`0xA5` Tooling & Testing** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,vitest,postman&theme=dark" height="42" alt="Tooling" /> |
 
 <p align="center"><img src="./assets/divider-glitch.svg" width="100%" alt="divider" /></p>
 
