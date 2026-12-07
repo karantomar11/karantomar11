@@ -20,16 +20,9 @@
 
 ### `0000 // OPERATIONAL DIRECTIVE`
 
-```yaml
-philosophy: "Deterministic execution at the edges; adaptive intelligence at the core."
-profile:
-  role: "Systems & Automation Engineer | Toolmaker & Interface Crafter"
-  focus:
-    - "Transforming unstructured real-world payloads into typed, idempotent pipelines"
-    - "Multi-agent orchestration & hybrid inference (Local Whisper/Ollama + Cloud APIs)"
-    - "Transactional database architecture (PostgreSQL RPC rollbacks, Drizzle ORM)"
-    - "High-density operator interfaces (Next.js, React, GSAP, Recharts)"
-```
+<p align="center">
+  <img src="./assets/directive-particles.gif" width="100%" alt="Operational Directive — Molecular Particle Dissolve" />
+</p>
 
 <p align="center"><img src="./assets/divider-glitch.svg" width="100%" alt="divider" /></p>
 
