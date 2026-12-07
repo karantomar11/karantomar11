@@ -18,7 +18,7 @@
 
 <p align="center"><img src="./assets/divider-glitch.svg" width="100%" alt="divider" /></p>
 
-### `0x00 // OPERATIONAL DIRECTIVE`
+### `0000 // OPERATIONAL DIRECTIVE`
 
 ```yaml
 philosophy: "Deterministic execution at the edges; adaptive intelligence at the core."
@@ -33,7 +33,7 @@ profile:
 
 <p align="center"><img src="./assets/divider-glitch.svg" width="100%" alt="divider" /></p>
 
-### `0x01 // SELECTED SYSTEM ARTIFACTS & BUILDS`
+### `0001 // SELECTED SYSTEM ARTIFACTS & BUILDS`
 
 <table>
   <!-- PROJECT 1 -->
@@ -119,23 +119,23 @@ profile:
 
 <p align="center"><img src="./assets/divider-glitch.svg" width="100%" alt="divider" /></p>
 
-### `0x02 // TECH STACK & ENGINEERING TOOLKIT`
+### `0010 // TECH STACK & ENGINEERING TOOLKIT`
 
 | Domain | Stack Icons |
 | :--- | :--- |
-| **`0xA1` Languages** | <img src="https://skillicons.dev/icons?i=py,ts,js,c&theme=dark" height="42" alt="Languages" /> |
-| **`0xA2` Frontend & UI** | <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,html,css&theme=dark" height="42" alt="Frontend" /> |
-| **`0xA3` Backend & Pipelines** | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,docker,linux,bash&theme=dark" height="42" alt="Backend" /> |
-| **`0xA4` Database & Cloud** | <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,gcp,firebase,aws&theme=dark" height="42" alt="Database & Cloud" /> |
-| **`0xA5` Tooling & Testing** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,vitest,postman&theme=dark" height="42" alt="Tooling" /> |
+| **`0001` Languages** | <img src="https://skillicons.dev/icons?i=py,ts,js,c&theme=dark" height="42" alt="Languages" /> |
+| **`0010` Frontend & UI** | <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite,html,css&theme=dark" height="42" alt="Frontend" /> |
+| **`0011` Backend & Pipelines** | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,docker,linux,bash&theme=dark" height="42" alt="Backend" /> |
+| **`0100` Database & Cloud** | <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,gcp,firebase,aws&theme=dark" height="42" alt="Database & Cloud" /> |
+| **`0101` Tooling & Testing** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,vitest,postman&theme=dark" height="42" alt="Tooling" /> |
 
 <p align="center"><img src="./assets/divider-glitch.svg" width="100%" alt="divider" /></p>
 
-### `0x03 // ACTIVE SIGNALS`
+### `0011 // ACTIVE SIGNALS`
 
-* `0x10` **Current Execution:** Computer Science student at Humboldt-Universität zu Berlin (Bilingual: German C1 / English C1).
-* `0x11` **Availability:** Open for 15–20h/week Werkstudent positions in automation engineering, backend pipelines, or AI systems.
-* `0x12` **Craft:** Bridging rigorous software architecture with retro-cybertech interfaces and expressive software tools.
+* `0001` **Current Execution:** Computer Science student at Humboldt-Universität zu Berlin (Bilingual: German C1 / English C1).
+* `0010` **Availability:** Open for 15–20h/week Werkstudent positions in automation engineering, backend pipelines, or AI systems.
+* `0011` **Craft:** Bridging rigorous software architecture with retro-cybertech interfaces and expressive software tools.
 
 <br/>
 
