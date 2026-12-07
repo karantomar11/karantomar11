@@ -40,7 +40,7 @@ profile:
   <tr>
     <td width="38%" valign="top" align="center">
       <a href="https://github.com/karantomar11">
-        <img src="./assets/card-leadpilot.svg" width="100%" alt="LeadPilot CRT Card" />
+        <img src="./assets/card-leadpilot.gif" width="100%" alt="LeadPilot CRT Card" />
       </a>
       <br/><br/>
       <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker&theme=dark" width="150px" alt="Stack" />
@@ -61,7 +61,7 @@ profile:
   <tr>
     <td width="38%" valign="top" align="center">
       <a href="https://github.com/karantomar11">
-        <img src="./assets/card-qc.svg" width="100%" alt="QC Engine CRT Card" />
+        <img src="./assets/card-qc.gif" width="100%" alt="QC Engine CRT Card" />
       </a>
       <br/><br/>
       <img src="https://skillicons.dev/icons?i=ts,react,tailwind,postgres&theme=dark" width="150px" alt="Stack" />
@@ -81,7 +81,7 @@ profile:
   <tr>
     <td width="38%" valign="top" align="center">
       <a href="https://github.com/karantomar11/KlassenKompass">
-        <img src="./assets/card-klassenkompass.svg" width="100%" alt="KlassenKompass CRT Card" />
+        <img src="./assets/card-klassenkompass.gif" width="100%" alt="KlassenKompass CRT Card" />
       </a>
       <br/><br/>
       <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" width="150px" alt="Stack" />
@@ -101,7 +101,7 @@ profile:
   <tr>
     <td width="38%" valign="top" align="center">
       <a href="https://github.com/karantomar11/AI_STUDY_AGENT">
-        <img src="./assets/card-study.svg" width="100%" alt="Study Factory CRT Card" />
+        <img src="./assets/card-study.gif" width="100%" alt="Study Factory CRT Card" />
       </a>
       <br/><br/>
       <img src="https://skillicons.dev/icons?i=py,vscode&theme=dark" width="100px" alt="Stack" />
