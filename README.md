@@ -31,17 +31,105 @@ profile:
 
 ---
 
-### `01 // SELECTED SYSTEM ARTIFACTS`
+### `01 // SELECTED SYSTEM ARTIFACTS & BUILDS`
 
-| System / Artifact | Scope & Architecture | Production Receipts | Access |
-| :--- | :--- | :--- | :---: |
-| **LeadPilot Pipeline** | Multi-source webhook engine (Gmail, Meta, Google Ads). Ingests PDF/CSV/text, geocodes coords, executes PV-rule rep routing, and syncs CRM. | 436 commits • Dockerized • Batch-retry & diagnostic endpoints • Custom MCP server | `PROD // PRIVATE` |
-| **QC Form & Rollback RPCs** | 124-field responsive technical inspection interface backed by transactional PLpgSQL rollback/state engines and ClickUp sync. | Form PR #18 • TDD-verified DB rollback RPCs (#96–#102) • Resend/Gmail fallback | `PROD // PRIVATE` |
-| **Lead Telemetry Dashboard** | Solo full-stack observability portal for ad webhook verification, automated deduplication, and pipeline health telemetry. | Express v5 • React • Drizzle ORM • PostgreSQL/Neon migration • 5-tab diagnostics UI | `PROD // PRIVATE` |
-| **UPS Nexus Platform** | Dual-language (DE/EN) training simulator for logistics sorting hubs and dangerous goods compliance. | Ratio-based Fisher-Yates weighted deck engine • LaTeX proofs • Cloudflare stack | `SYSTEMS // ARCHIVE` |
-| **[Multimodal Study Factory](https://github.com/karantomar11/AI_STUDY_AGENT)** | 6-phase document parsing pipeline converting complex academic PDFs into structured notes, audio podcasts, and visual briefs. | Gemini multimodal extraction • `pdfplumber` • `edge-tts` • `python-docx` | `PUBLIC // OSS` |
-| **[Hybrid Media Engine](https://github.com/karantomar11/AI-YouTube-Study-Assistant)** | Local-first audio processing & cloud intelligence pipeline generating automated lecture notes and study decks from video URLs. | Python • Ollama • OpenAI Whisper • ffmpeg • Gemini API orchestration | `PUBLIC // OSS` |
-| **[KlassenKompass](https://github.com/karantomar11/KlassenKompass)** | Teacher control plane delivering adaptive, multi-track curriculum generation for individualized student learning paths. | 3rd Place Buildathon Berlin • TypeScript full-stack • n8n automation engine | `HACKATHON // OSS` |
+<table>
+  <!-- PROJECT 1 -->
+  <tr>
+    <td width="38%" valign="top" align="center">
+      <br/>
+      <a href="https://github.com/karantomar11">
+        <img src="https://img.shields.io/badge/LEADPILOT-PIPELINE-00E5FF?style=for-the-badge&logo=fastapi&logoColor=070B12" width="100%" alt="LeadPilot" />
+      </a>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker&theme=dark" width="150px" alt="Stack" />
+      <br/><br/>
+      <code>STATUS: PROD // PRIVATE</code>
+    </td>
+    <td width="62%" valign="top">
+      <h4>⚡ LeadPilot Operational Pipeline</h4>
+      <p>High-throughput multi-source ingest engine routing live leads to CRM endpoints with zero manual intervention.</p>
+      <ul>
+        <li><b>Dynamic Webhooks:</b> Consumes payloads across Gmail, Meta Lead Ads, and partner APIs with strict deduplication.</li>
+        <li><b>Automated Georouting:</b> Geocodes coordinates via <code>geopy</code> to assign leads to the nearest sales team using custom PV criteria.</li>
+        <li><b>Resilience:</b> Built-in <code>batch-retry</code> recovery endpoints and custom MCP telemetry interface.</li>
+        <li><b>Receipts:</b> <code>436 commits</code> (64% codebase ownership) • Dockerized deployment.</li>
+      </ul>
+    </td>
+  </tr>
+
+  <!-- PROJECT 2 -->
+  <tr>
+    <td width="38%" valign="top" align="center">
+      <br/>
+      <a href="https://github.com/karantomar11">
+        <img src="https://img.shields.io/badge/QC_SYSTEM-TRANSACTIONS-7C4DFF?style=for-the-badge&logo=postgresql&logoColor=white" width="100%" alt="QC Form" />
+      </a>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=ts,react,tailwind,postgres&theme=dark" width="150px" alt="Stack" />
+      <br/><br/>
+      <code>STATUS: PROD // PRIVATE</code>
+    </td>
+    <td width="62%" valign="top">
+      <h4>🛡️ 124-Field Inspection Engine &amp; DB Rollbacks</h4>
+      <p>Mission-critical site inspection interface engineered with strict database transactional safety.</p>
+      <ul>
+        <li><b>Operator UI:</b> 124-field dynamic technical audit form supporting complex PV and heat-pump validations (PR #18).</li>
+        <li><b>ACID Safety:</b> TDD-verified PLpgSQL PostgreSQL functions executing safe approve, reject, and state rollback RPCs (PRs #96–#102).</li>
+        <li><b>Operational Sync:</b> Automated ClickUp status updates with dual Gmail and Resend notification fallbacks.</li>
+      </ul>
+    </td>
+  </tr>
+
+  <!-- PROJECT 3 -->
+  <tr>
+    <td width="38%" valign="top" align="center">
+      <br/>
+      <a href="https://github.com/karantomar11/KlassenKompass">
+        <img src="https://img.shields.io/badge/KLASSENKOMPASS-3RD_PLACE-00FFC4?style=for-the-badge&logo=nextdotjs&logoColor=070B12" width="100%" alt="KlassenKompass" />
+      </a>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" width="150px" alt="Stack" />
+      <br/><br/>
+      <a href="https://github.com/karantomar11/KlassenKompass">
+        <img src="https://img.shields.io/badge/REPO-PUBLIC_OSS-blue?style=flat-square" alt="OSS" />
+      </a>
+    </td>
+    <td width="62%" valign="top">
+      <h4>🏆 KlassenKompass (Buildathon Berlin — 3rd Place)</h4>
+      <p>AI-assisted teacher cockpit generating individualized learning trajectories across varying student proficiency levels.</p>
+      <ul>
+        <li><b>Agent Orchestration:</b> Multi-stage prompt chains orchestrating student diagnostics into targeted exercises.</li>
+        <li><b>Interface:</b> High-density cockpit built on TypeScript and React/Next.js.</li>
+        <li><b>Automation:</b> n8n event workflows triggering real-time feedback loops.</li>
+      </ul>
+    </td>
+  </tr>
+
+  <!-- PROJECT 4 -->
+  <tr>
+    <td width="38%" valign="top" align="center">
+      <br/>
+      <a href="https://github.com/karantomar11/AI_STUDY_AGENT">
+        <img src="https://img.shields.io/badge/STUDY_AGENT-MULTIMODAL-FF9100?style=for-the-badge&logo=python&logoColor=070B12" width="100%" alt="Study Agent" />
+      </a>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=py,vscode&theme=dark" width="100px" alt="Stack" />
+      <br/><br/>
+      <a href="https://github.com/karantomar11/AI_STUDY_AGENT">
+        <img src="https://img.shields.io/badge/REPO-PUBLIC_OSS-blue?style=flat-square" alt="OSS" />
+      </a>
+    </td>
+    <td width="62%" valign="top">
+      <h4>📚 Multimodal Document Transformation Pipeline</h4>
+      <p>End-to-end Python pipeline extracting dense academic textbooks into rich revision media suites.</p>
+      <ul>
+        <li><b>Multimodal Extraction:</b> Employs Gemini vision APIs and <code>pdfplumber</code> to parse mathematical notations, diagrams, and text hierarchies.</li>
+        <li><b>Media Synthesis:</b> Auto-generates structured markdown notes, audio revision podcasts via <code>edge-tts</code>, and formatted docx manuals.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
